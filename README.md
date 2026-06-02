@@ -375,8 +375,8 @@ The core library has no Node.js dependencies and can run in the browser. The CLI
 
 ### Prerequisites
 
-- Node.js ≥ 20
-- pnpm ≥ 9
+- Node.js ≥ 22
+- pnpm ≥ 11
 
 ### Setup
 
