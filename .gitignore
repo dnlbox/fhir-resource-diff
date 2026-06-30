@@ -24,8 +24,12 @@ coverage/
 *.swo
 .DS_Store
 
-# Claude Code
+# AI tooling
 .claude/
+.agents/
+skills-lock.json
+BUILD_STATE.md
+ROADMAP.md
 
 # Internal maintainer notes (not published)
 AGENTS.md

@@ -1,6 +1,11 @@
 import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
 import fs from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const rootPackagePath = path.resolve(__dirname, "..", "..", "package.json");
 
 const HOSTNAME = "https://dnlbox.github.io/fhir-resource-diff";
 const DESCRIPTION =
@@ -9,6 +14,13 @@ const DESCRIPTION =
 export default defineConfig({
   site: HOSTNAME,
   base: "/fhir-resource-diff",
+  vite: {
+    resolve: {
+      alias: {
+        "~rootPackage": rootPackagePath,
+      },
+    },
+  },
   integrations: [
     starlight({
       title: "fhir-resource-diff",
