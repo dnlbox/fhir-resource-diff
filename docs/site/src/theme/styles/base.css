@@ -124,7 +124,7 @@ h3 code {
   }
 
   /* Force the main content pane to fill the remaining viewport space */
-  :global([data-has-sidebar][data-has-toc]) .main-pane {
+  [data-has-sidebar][data-has-toc] .main-pane {
     width: calc(100% - var(--sl-sidebar-width)) !important;
   }
 

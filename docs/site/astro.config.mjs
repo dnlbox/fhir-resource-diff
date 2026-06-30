@@ -9,9 +9,6 @@ const DESCRIPTION =
 export default defineConfig({
   site: HOSTNAME,
   base: "/fhir-resource-diff",
-  legacy: {
-    collections: true,
-  },
   integrations: [
     starlight({
       title: "fhir-resource-diff",
@@ -40,11 +37,11 @@ export default defineConfig({
       sidebar: [
         {
           label: "Guide",
-          autogenerate: { directory: "guide" },
+          items: [{ autogenerate: { directory: "guide" } }],
         },
         {
           label: "Reference",
-          autogenerate: { directory: "reference" },
+          items: [{ autogenerate: { directory: "reference" } }],
         },
         {
           label: "Ecosystem",
