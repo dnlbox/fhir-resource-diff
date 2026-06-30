@@ -2,9 +2,11 @@
 import { Code } from 'astro/components';
 import '@fontsource-variable/space-grotesk';
 import '@fontsource-variable/plus-jakarta-sans';
+import rootPackage from '~rootPackage';
 
 const title = "fhir-resource-diff";
 const tagline = "Structural FHIR resource operations for CI pipelines and AI agents. No server. No Java runtime.";
+const cliVersion = rootPackage.version;
 
 const installCmd = "npm install -g fhir-resource-diff";
 
@@ -305,7 +307,7 @@ const customTheme = {
               <span class="control maximize"></span>
             </div>
             <span class="terminal-title">bash — fhir-resource-diff demo</span>
-            <div class="terminal-lang">CLI v0.8.4</div>
+            <div class="terminal-lang">CLI v{cliVersion}</div>
           </div>
           
           <!-- Terminal Main Body -->
